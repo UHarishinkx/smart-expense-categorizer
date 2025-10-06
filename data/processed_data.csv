@@ -1,0 +1,100 @@
+text,amount,category,processed_text,extracted_amount,keywords,text_length,word_count
+IndiGo payment Rs 500 completed,500,Travel,indigo payment rs completed,500,['indigo'],27,4
+Apollo Pharmacy transaction Rs 1454,1454,Healthcare,apollo pharmacy transaction rs,1454,"['apollo', 'pharmacy']",30,4
+Dominos transaction Rs 41,41,Food,dominos transaction rs,41,['dominos'],22,3
+Payment of Rs 1020 to 1mg successful,1020,Healthcare,payment of rs to 1mg successful,1020,['1mg'],31,6
+You paid Stationery Rs 890,890,Education,you paid stationery rs,890,['stationery'],22,4
+Rs 2325 paid to Mobile Recharge via UPI,2325,Bills,rs paid to mobile recharge via upi,2325,"['mobile', 'recharge']",34,7
+Petrol Pump payment Rs 4240 completed,4240,Other,petrol pump payment rs completed,4240,"['petrol', 'pump']",32,5
+Book Purchase - Rs 5570 charged,5570,Education,book purchase rs charged,5570,"['book', 'purchase']",24,4
+Rs 6200 spent at Udemy,6200,Education,rs spent at udemy,6200,['udemy'],17,4
+Airtel Recharge payment Rs 2240 completed,2240,Bills,airtel recharge payment rs completed,2240,"['airtel', 'recharge']",36,5
+Debit: Swiggy Rs 610,610,Food,debit swiggy rs,610,['swiggy'],15,3
+ATM Withdrawal payment Rs 4310 completed,4310,Other,atm withdrawal payment rs completed,4310,"['atm', 'withdrawal']",35,5
+Debit: IndiGo Rs 2070,2070,Travel,debit indigo rs,2070,['indigo'],15,3
+Ola transaction Rs 1510,1510,Travel,ola transaction rs,1510,['ola'],18,3
+Paid  Rs  200 at Zomato,200,Food,paid rs at zomato,200,['zomato'],17,4
+Apollo Hospital - Rs 1910 charged,1910,Healthcare,apollo hospital rs charged,1910,"['apollo', 'hospital']",26,4
+Rs 300 paid to IndiGo via UPI,300,Travel,rs paid to indigo via upi,300,['indigo'],25,6
+Apollo Hospital Rs 830 debited,830,Healthcare,apollo hospital rs debited,830,"['apollo', 'hospital']",26,4
+You paid Rapido Rs 1760,1760,Travel,you paid rapido rs,1760,['rapido'],18,4
+Rapido payment Rs 1920 completed,1920,Travel,rapido payment rs completed,1920,['rapido'],27,4
+Paid Rs 2660 at BigBasket,2660,Shopping,paid rs at bigbasket,2660,['bigbasket'],20,4
+Ajio payment Rs 3260 completed,3260,Shopping,ajio payment rs completed,3260,['ajio'],25,4
+You paid IRCTC Rs 1420,1420,Travel,you paid irctc rs,1420,['irctc'],17,4
+Apollo Hospital - Rs 1822 charged,1822,Healthcare,apollo hospital rs charged,1822,"['apollo', 'hospital']",26,4
+Rs 400 paid to Mobile Recharge via UPI,400,Bills,rs paid to mobile recharge via upi,400,"['mobile', 'recharge']",34,7
+Rs 417 paid to Swiggy via UPI,417,Food,rs paid to swiggy via upi,417,['swiggy'],25,6
+Netflix transaction Rs 920,920,Entertainment,netflix transaction rs,920,['netflix'],22,3
+irctc transaction rs 320,320,Travel,irctc transaction rs,320,['irctc'],20,3
+Paid Rs 6327 at Croma,6327,Shopping,paid rs at croma,6327,['croma'],16,4
+Paid Rs 4370 at Grocery Store,4370,Other,paid rs at grocery store,4370,"['grocery', 'store']",24,5
+Rs 700 paid to ATM Withdrawal via UPI,700,Other,rs paid to atm withdrawal via upi,700,"['atm', 'withdrawal']",33,7
+Debit: BookMyShow Rs 1240,1240,Entertainment,debit bookmyshow rs,1240,['bookmyshow'],19,3
+Water  Bill - Rs 1250 charged,1250,Bills,water bill rs charged,1250,"['water', 'bill']",21,4
+Rs 4140 paid to School Fees via UPI,4140,Education,rs paid to school fees via upi,4140,"['school', 'fees']",30,7
+McDonalds - Rs 210 charged,210,Food,mcdonalds rs charged,210,['mcdonalds'],20,3
+Paid Rs 470 at Amazon Prime,470,Entertainment,paid rs at amazon prime,470,"['amazon', 'prime']",23,5
+Debit: ATM Withdrawal Rs 3810,3810,Other,debit atm withdrawal rs,3810,"['atm', 'withdrawal']",23,4
+Paid Rs 1270 at Netflix,1270,Entertainment,paid rs at netflix,1270,['netflix'],18,4
+PharmEasy - Rs 410 charged,410,Healthcare,pharmeasy rs charged,410,['pharmeasy'],20,3
+Rs 1060 paid to Electricity Bill via UPI,1060,Bills,rs paid to electricity bill via upi,1060,"['electricity', 'bill']",35,7
+School Fees Rs 17920 debited,17920,Education,school fees rs debited,17920,"['school', 'fees']",22,4
+Payment of Rs 210 to Netflix successful,210,Entertainment,payment of rs to netflix successful,210,['netflix'],35,6
+Payment of Rs 6810 to Book Purchase successful,6810,Education,payment of rs to book purchase successful,6810,"['book', 'purchase']",41,7
+Book Purchase payment Rs 19000 completed,19000,Education,book purchase payment rs completed,19000,"['book', 'purchase']",34,5
+Paid Rs 2840 at Petrol Pump,2840,Other,paid rs at petrol pump,2840,"['petrol', 'pump']",22,5
+Myntra payment Rs 2644 completed,2644,Shopping,myntra payment rs completed,2644,['myntra'],27,4
+Spotify transaction Rs 1612,1612,Entertainment,spotify transaction rs,1612,['spotify'],22,3
+Udemy - Rs 6163 charged,6163,Education,udemy rs charged,6163,['udemy'],16,3
+Ola payment Rs 2190 completed,2190,Travel,ola payment rs completed,2190,['ola'],24,4
+Amazon transaction Rs 2357,2357,Shopping,amazon transaction rs,2357,['amazon'],21,3
+McDonalds Rs 120 debited,120,Food,mcdonalds rs debited,120,['mcdonalds'],20,3
+Airtel Recharge payment Rs 370 completed,370,Bills,airtel recharge payment rs completed,370,"['airtel', 'recharge']",36,5
+Payment of Rs 10640 to Byju successful,10640,Education,payment of rs to byju successful,10640,['byju'],32,6
+Bank Transfer transaction Rs 1850,1850,Other,bank transfer transaction rs,1850,"['bank', 'transfer']",28,4
+Paid Rs 3990 at Bank Transfer,3990,Other,paid rs at bank transfer,3990,"['bank', 'transfer']",24,5
+You paid Reliance Digital Rs 4522,4522,Shopping,you paid reliance digital rs,4522,"['reliance', 'digital']",28,5
+Uber Rs 260 debited,260,Travel,uber rs debited,260,['uber'],15,3
+Apollo Pharmacy - Rs 720 charged,720,Healthcare,apollo pharmacy rs charged,720,"['apollo', 'pharmacy']",26,4
+Rs 2640 paid to Mobile Recharge via UPI,2640,Bills,rs paid to mobile recharge via upi,2640,"['mobile', 'recharge']",34,7
+APOLLO HOSPITAL RS 1017 DEBITED,1017,Healthcare,apollo hospital rs debited,1017,"['apollo', 'hospital']",26,4
+APOLLO PHARMACY PAYMENT RS 360 COMPLETED,360,Healthcare,apollo pharmacy payment rs completed,360,"['apollo', 'pharmacy']",36,5
+BookMyShow payment Rs 220 completed,220,Entertainment,bookmyshow payment rs completed,220,['bookmyshow'],31,4
+Paid Rs 973 at Petrol Pump,973,Other,paid rs at petrol pump,973,"['petrol', 'pump']",22,5
+Medlife Rs 370 debited,370,Healthcare,medlife rs debited,370,['medlife'],18,3
+Paid Rs 1791 at Apollo Pharmacy,1791,Healthcare,paid rs at apollo pharmacy,1791,"['apollo', 'pharmacy']",26,5
+You paid Hotstar Rs 460,460,Entertainment,you paid hotstar rs,460,['hotstar'],19,4
+Debit: Netflix Rs 612,612,Entertainment,debit netflix rs,612,['netflix'],16,3
+Payment of Rs 280 to Swiggy successful,280,Food,payment of rs to swiggy successful,280,['swiggy'],34,6
+Rs 1180 spent at Mobile Recharge,1180,Bills,rs spent at mobile recharge,1180,"['mobile', 'recharge']",27,5
+BookMyShow payment Rs 200 completed,200,Entertainment,bookmyshow payment rs completed,200,['bookmyshow'],31,4
+Swiggy payment Rs 570 completed,570,Food,swiggy payment rs completed,570,['swiggy'],27,4
+You paid School Fees Rs 2580,2580,Education,you paid school fees rs,2580,"['school', 'fees']",23,5
+Coursera  payment Rs 9500 completed,9500,Education,coursera payment rs completed,9500,['coursera'],29,4
+Myntra payment Rs 1520 completed,1520,Shopping,myntra payment rs completed,1520,['myntra'],27,4
+You paid Zomato Rs 520,520,Food,you paid zomato rs,520,['zomato'],18,4
+Udemy payment Rs 7640 completed,7640,Education,udemy payment rs completed,7640,['udemy'],26,4
+Payment of Rs 650 to Mobile Recharge successful,650,Bills,payment of rs to mobile recharge successful,650,"['mobile', 'recharge']",43,7
+Petrol Pump Rs 1730 debited,1730,Other,petrol pump rs debited,1730,"['petrol', 'pump']",22,4
+Debit: Petrol Pump Rs 4950,4950,Other,debit petrol pump rs,4950,"['petrol', 'pump']",20,4
+Broadband Bill - Rs 1170 charged,1170,Bills,broadband bill rs charged,1170,"['broadband', 'bill']",25,4
+Debit: Mobile Recharge Rs 2850,2850,Bills,debit mobile recharge rs,2850,"['mobile', 'recharge']",24,4
+Swiggy - Rs 690 charged,690,Food,swiggy rs charged,690,['swiggy'],17,3
+Reliance Digital - Rs 4200 charged,4200,Shopping,reliance digital rs charged,4200,"['reliance', 'digital']",27,4
+Rs 3940 paid to Stationery via UPI,3940,Education,rs paid to stationery via upi,3940,['stationery'],29,6
+Payment of Rs 215 to YouTube Premium successful,215,Entertainment,payment of rs to youtube premium successful,215,"['youtube', 'premium']",43,7
+Payment of Rs 841 to BigBasket successful,841,Shopping,payment of rs to bigbasket successful,841,['bigbasket'],37,6
+Rapido transaction Rs 222,222,Travel,rapido transaction rs,222,['rapido'],21,3
+Rs 2330 paid to Uber via UPI,2330,Travel,rs paid to uber via upi,2330,['uber'],23,6
+Rs 920 spent at Food Court,920,Food,rs spent at food court,920,"['food', 'court']",22,5
+Paid RS 1421 at Apollo Hospital,1421,Healthcare,paid rs at apollo hospital,1421,"['apollo', 'hospital']",26,5
+Paid Rs 320 at BookMyShow,320,Entertainment,paid rs at bookmyshow,320,['bookmyshow'],21,4
+Spotify payment Rs 1230 completed,1230,Entertainment,spotify payment rs completed,1230,['spotify'],28,4
+Rs 720 paid to Flipkart via UPI,720,Shopping,rs paid to flipkart via upi,720,['flipkart'],27,6
+Debit: Croma Rs 1230,1230,Shopping,debit croma rs,1230,['croma'],14,3
+Paid Rs 2850 at Amazon,2850,Shopping,paid rs at amazon,2850,['amazon'],17,4
+ATM Withdrawal transaction Rs 4150,4150,Other,atm withdrawal transaction rs,4150,"['atm', 'withdrawal']",29,4
+Rs 100 spent at Dominos,100,Food,rs spent at dominos,100,['dominos'],19,4
+Paid Rs 3680 at Mobile Recharge,3680,Bills,paid rs at mobile recharge,3680,"['mobile', 'recharge']",26,5
+Myntra  Rs  260 debited,260,Shopping,myntra rs debited,260,['myntra'],17,3
